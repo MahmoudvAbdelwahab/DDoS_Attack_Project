@@ -1,0 +1,8 @@
+capture_interface: lo
+flow_timeout: 10
+model_path: models/model.pkl
+alert_threshold: 0.6
+mitigation:
+  enabled: true
+  method: iptables
+  block_duration: 3600
